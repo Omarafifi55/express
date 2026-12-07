@@ -1,0 +1,30 @@
+[
+  {
+    "id": 2,
+    "name": "omar8",
+    "email": "omar5@gmail.com",
+    "password": "2222",
+    "age": 7
+  },
+  {
+    "id": 3,
+    "name": "ahmed",
+    "email": "ahmed@gmail.com",
+    "password": "2222",
+    "age": 4
+  },
+  {
+    "id": 4,
+    "name": "saif",
+    "email": "saif@gmail.com",
+    "password": "2222",
+    "age": 15
+  },
+  {
+    "id": 6,
+    "name": "omar8",
+    "email": "omar5@gmail.com",
+    "password": "2222",
+    "age": 7
+  }
+]
